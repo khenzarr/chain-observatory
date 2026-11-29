@@ -1,0 +1,1193 @@
+{
+  "anomaly_count": 1,
+  "collected_at_utc": "2026-11-29T01:22:38Z",
+  "collector_version": "0.3.0",
+  "healthy_network_count": 5,
+  "network_count": 6,
+  "networks": [
+    {
+      "anomalies": [
+        {
+          "kind": "degraded-health",
+          "severity": "medium",
+          "value": 69
+        }
+      ],
+      "avg_latency_ms": 50.98,
+      "block_number": null,
+      "calls": [
+        {
+          "error": null,
+          "latency_ms": 100.74,
+          "method": "eth_chainId",
+          "ok": true,
+          "result": "0x1"
+        },
+        {
+          "error": "{\"code\": -32046, \"message\": \"Cannot fulfill request\"}",
+          "latency_ms": 56.25,
+          "method": "eth_blockNumber",
+          "ok": false,
+          "result": null
+        },
+        {
+          "error": "{\"code\": -32046, \"message\": \"Cannot fulfill request\"}",
+          "latency_ms": 252.88,
+          "method": "eth_gasPrice",
+          "ok": false,
+          "result": null
+        },
+        {
+          "error": null,
+          "latency_ms": 35.68,
+          "method": "web3_clientVersion",
+          "ok": true,
+          "result": "cloudflare-ethereum"
+        },
+        {
+          "error": "{\"code\": -32603, \"message\": \"Internal error\"}",
+          "latency_ms": 38.87,
+          "method": "eth_getBlockByNumber",
+          "ok": false,
+          "result": null
+        },
+        {
+          "error": null,
+          "latency_ms": 36.13,
+          "method": "eth_syncing",
+          "ok": true,
+          "result": false
+        },
+        {
+          "error": null,
+          "latency_ms": 31.36,
+          "method": "net_version",
+          "ok": true,
+          "result": "1"
+        },
+        {
+          "error": "{\"code\": -32603, \"message\": \"Internal error\"}",
+          "latency_ms": 42.08,
+          "method": "eth_feeHistory",
+          "ok": false,
+          "result": null
+        },
+        {
+          "error": "{\"code\": -32601, \"message\": \"Method not found\"}",
+          "latency_ms": 33.24,
+          "method": "eth_maxPriorityFeePerGas",
+          "ok": false,
+          "result": null
+        },
+        {
+          "error": "{\"code\": -32042, \"message\": \"Method not supported\"}",
+          "latency_ms": 31.45,
+          "method": "net_peerCount",
+          "ok": false,
+          "result": null
+        }
+      ],
+      "capabilities": {
+        "eth_feeHistory": false,
+        "eth_maxPriorityFeePerGas": false,
+        "net_peerCount": false
+      },
+      "chain_id": 1,
+      "chain_id_matches_expected": true,
+      "client_version": "cloudflare-ethereum",
+      "expected_chain_id": 1,
+      "family": "ethereum",
+      "fee_history": null,
+      "gas_price_wei": null,
+      "health_score": 69,
+      "latest_block": null,
+      "max_priority_fee_per_gas_wei": null,
+      "name": "ethereum-mainnet",
+      "net_version": "1",
+      "ok": true,
+      "peer_count": null,
+      "progression": null,
+      "success_ratio": 0.5714,
+      "successful_calls": 4,
+      "syncing": false,
+      "total_calls": 7
+    },
+    {
+      "anomalies": [],
+      "avg_latency_ms": 481.4,
+      "block_number": 33677904,
+      "calls": [
+        {
+          "error": null,
+          "latency_ms": 476.67,
+          "method": "eth_chainId",
+          "ok": true,
+          "result": "0x13b2"
+        },
+        {
+          "error": null,
+          "latency_ms": 456.59,
+          "method": "eth_blockNumber",
+          "ok": true,
+          "result": "0x201e250"
+        },
+        {
+          "error": null,
+          "latency_ms": 480.31,
+          "method": "eth_gasPrice",
+          "ok": true,
+          "result": "0x6fc23ac00"
+        },
+        {
+          "error": null,
+          "latency_ms": 605.39,
+          "method": "web3_clientVersion",
+          "ok": true,
+          "result": "reth/v2.2.0-508cbdf/x86_64-unknown-linux-gnu"
+        },
+        {
+          "error": null,
+          "latency_ms": 426.26,
+          "method": "eth_getBlockByNumber",
+          "ok": true,
+          "result": {
+            "baseFeePerGas": "0x4a817c800",
+            "blobGasUsed": "0x0",
+            "difficulty": "0x0",
+            "excessBlobGas": "0x0",
+            "extraData": "0x00000004a817c800",
+            "gasLimit": "0x1c9c380",
+            "gasUsed": "0x3ef2f",
+            "hash": "0x138109acba04b7182fc1d7b09dade52e5a8f44fb8ef7b4b8ae9b1b7e747a0d79",
+            "logsBloom": "0x00010800000000000000000c000000000000001000810000200000000001400000000100000002000000000000200000020000008400000000000000002900000000000000004000000041080000000001000000008008200080000000010000000000000000000020000002000000000000000000000000000000100000204000200400008000000000020000000100000800000800000000000000000800000200000000000000000000200000000000000000000000000000000c4000000000000402000000000008001000000000020000000000000040000004000000480010000000000000004400000100000000000004000000000000000002000400",
+            "miner": "0x3286a95d285123968a916c5568d82e78267ad7c8",
+            "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "nonce": "0x0000000000000000",
+            "number": "0x201e253",
+            "parentBeaconBlockRoot": "0xcba39f13095722cc497a6d562d53d06028db95625be483525477e2a745293157",
+            "parentHash": "0xcba39f13095722cc497a6d562d53d06028db95625be483525477e2a745293157",
+            "receiptsRoot": "0x68b335d868429d8bd2f30b548ab580db75a76613d17b66f3af4e63a18698ed1e",
+            "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x8d6",
+            "stateRoot": "0xba43a608a0f8d872d4a6cd59cee792f93e8d1324904f2c8e19597248880fac33",
+            "timestamp": "0x6b0b7e61",
+            "transactions": [
+              "0xfbd514b75d21adfb481ae2119648f85be5253cdea89513c145b3c49010cfaaa3"
+            ],
+            "transactionsRoot": "0x5413d39f2b58a87b22a654c6756b0bf924d628223ac517fdd71df9882c2c1d99",
+            "uncles": [],
+            "withdrawals": [],
+            "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+          }
+        },
+        {
+          "error": null,
+          "latency_ms": 460.76,
+          "method": "eth_syncing",
+          "ok": true,
+          "result": false
+        },
+        {
+          "error": null,
+          "latency_ms": 463.81,
+          "method": "net_version",
+          "ok": true,
+          "result": "5042"
+        },
+        {
+          "error": null,
+          "latency_ms": 429.64,
+          "method": "eth_feeHistory",
+          "ok": true,
+          "result": {
+            "baseFeePerBlobGas": [
+              "0x1",
+              "0x1",
+              "0x1",
+              "0x1",
+              "0x1",
+              "0x1"
+            ],
+            "baseFeePerGas": [
+              "0x4a817c800",
+              "0x4a817c800",
+              "0x4a817c800",
+              "0x4a817c800",
+              "0x4a817c800",
+              "0x4a817c800"
+            ],
+            "blobGasUsedRatio": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gasUsedRatio": [
+              0.0236028,
+              0.008594633333333334,
+              0.07118103333333334,
+              0.0,
+              0.0159723
+            ],
+            "oldestBlock": "0x201e252",
+            "reward": [
+              [
+                "0x12a05f200",
+                "0x12a05f200",
+                "0x2540be400"
+              ],
+              [
+                "0x6fc23ac00",
+                "0x6fc23ac00",
+                "0x6fc23ac00"
+              ],
+              [
+                "0x12a05f200",
+                "0x2540be400",
+                "0x4a817c800"
+              ],
+              [
+                "0x0",
+                "0x0",
+                "0x0"
+              ],
+              [
+                "0x12a05f200",
+                "0x12a05f200",
+                "0x12a05f200"
+              ]
+            ]
+          }
+        },
+        {
+          "error": null,
+          "latency_ms": 485.79,
+          "method": "eth_maxPriorityFeePerGas",
+          "ok": true,
+          "result": "0x2540be400"
+        },
+        {
+          "error": null,
+          "latency_ms": 458.22,
+          "method": "net_peerCount",
+          "ok": true,
+          "result": "0xb"
+        }
+      ],
+      "capabilities": {
+        "eth_feeHistory": true,
+        "eth_maxPriorityFeePerGas": true,
+        "net_peerCount": true
+      },
+      "chain_id": 5042,
+      "chain_id_matches_expected": true,
+      "client_version": "reth/v2.2.0-508cbdf/x86_64-unknown-linux-gnu",
+      "expected_chain_id": 5042,
+      "family": "arc",
+      "fee_history": {
+        "base_fee_max_wei": 20000000000,
+        "base_fee_min_wei": 20000000000,
+        "gas_used_ratio_avg": 0.0239,
+        "oldest_block": 33677906,
+        "priority_fee_p50_avg_wei": 10000000000
+      },
+      "gas_price_wei": 30000000000,
+      "health_score": 95,
+      "latest_block": {
+        "age_seconds": 0,
+        "base_fee_per_gas_wei": 20000000000,
+        "gas_limit": 30000000,
+        "gas_used": 257839,
+        "gas_utilization_pct": 0.86,
+        "hash": "0x138109acba04b7182fc1d7b09dade52e5a8f44fb8ef7b4b8ae9b1b7e747a0d79",
+        "number": 33677907,
+        "timestamp": 1795915361,
+        "transaction_count": 1
+      },
+      "max_priority_fee_per_gas_wei": 10000000000,
+      "name": "arc-mainnet",
+      "net_version": "5042",
+      "ok": true,
+      "peer_count": 11,
+      "progression": {
+        "blocks_advanced": 36271,
+        "elapsed_seconds": 18373.0,
+        "estimated_block_time_seconds": 0.507,
+        "previous_block": 33641633
+      },
+      "success_ratio": 1.0,
+      "successful_calls": 7,
+      "syncing": false,
+      "total_calls": 7
+    },
+    {
+      "anomalies": [],
+      "avg_latency_ms": 90.27,
+      "block_number": 63624944,
+      "calls": [
+        {
+          "error": null,
+          "latency_ms": 105.36,
+          "method": "eth_chainId",
+          "ok": true,
+          "result": "0x2105"
+        },
+        {
+          "error": null,
+          "latency_ms": 86.0,
+          "method": "eth_blockNumber",
+          "ok": true,
+          "result": "0x3cad6f0"
+        },
+        {
+          "error": null,
+          "latency_ms": 86.89,
+          "method": "eth_gasPrice",
+          "ok": true,
+          "result": "0x5b8d80"
+        },
+        {
+          "error": null,
+          "latency_ms": 89.31,
+          "method": "web3_clientVersion",
+          "ok": true,
+          "result": "reth/v2.5.2-9e380dd/x86_64-unknown-linux-gnu/base/v1.5.6"
+        },
+        {
+          "error": null,
+          "latency_ms": 88.19,
+          "method": "eth_getBlockByNumber",
+          "ok": true,
+          "result": {
+            "baseFeePerGas": "0x4c4b40",
+            "blobGasUsed": "0x4e0c0",
+            "difficulty": "0x0",
+            "excessBlobGas": "0x0",
+            "extraData": "0x01000003e80000000500000000004c4b40",
+            "gasLimit": "0x2625a00",
+            "gasUsed": "0x2695ea",
+            "hash": "0xc618116b3abb7a2aa1596d460da864e3ff51771e79755a512f3204caa7081e4d",
+            "logsBloom": "0x0000940000005c5000013000020800200040000004040000000410000010000030080100102000000400821100201001040800062004200082800702003089001000000000808128500004080001000008402400104800903010000080241002008000000208040000000001244008000002510400050004c0808012002804004120200c38000000d0000002100400004000800004204000402000000400000002000000400411091240000800021000620400028008040a02030200000040920900010200010061004148008020080104c0000012600000000201000000200000112c000404000020000120402230428086200000000000000a800000020000",
+            "miner": "0x4200000000000000000000000000000000000011",
+            "mixHash": "0x238b759f16a9f89ed9fe0cd2ed83b0372b628b1700b6f56cd4f02dc4bbd376c8",
+            "nonce": "0x0000000000000000",
+            "number": "0x3cad6f1",
+            "parentBeaconBlockRoot": "0xf9673171fdb5c3b90b5e8df18628864b010ada57d3cbf56543c6bc4ef241548b",
+            "parentHash": "0x48a54fc5d7160c6a7a37605e333025ddb5b518566ab27479695d6f2eb2351cea",
+            "receiptsRoot": "0x07cdf4d3cdfe701bc06e47e4e16653469a974c7a375a33ff545ab1b837f8e52f",
+            "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x18fc",
+            "stateRoot": "0xf92145527510e9ccbb2e8291f42225b232bc15a171a44e7a8f3882bcea73c462",
+            "timestamp": "0x6b0b7e64",
+            "timestampMs": "0x1a224e5b8f8",
+            "transactions": [
+              "0x09b2c473bcc13f0ccaa06a20b7bd3a2c2b7452a632d3c546faa753c43d5961c5",
+              "0x00fba60c70a9635d61a427b564e66b8b30d4fa8a670b66cbd98caa58bd1c92c3",
+              "0x62579fd9f67c391d670f5de2cb2aa98dc271feb4448353fae86e7b3ebe08de41",
+              "0x2770026b8291609b5f25f746823d29de66473ff68fa1dc934afd9f821e481f06",
+              "0x85090ffec6fd34b70b5f5001d459e20a666a06690464751b7f9ac106761a99b3",
+              "0x93638a10eea04f43ee886e31a7579a6670d6c013e346c6fbe541d88c158a2b9e",
+              "0x81b1705c470efb3ae19f89259360a735db1bc7f6e9bc743437eb96a48a2ac9e0",
+              "0x84b83caeb32650123cdf87ac033ab158ae8022d03d2e1bf01e98fcbcda3182ab",
+              "0xf4b5222f591f448c7230948e3a4edbe6580f238a182f66633a9e37b38d251278",
+              "0x60772482e879f887a8cdcd0f26f0000800aaf1341f04f37e13ce15a75b4acffd",
+              "0x8d901ef6cfceff23892934f79ce1a24608c94d4fd080ce327cb15b6e6aed918c",
+              "0xfa8b2f23144de2b8ad95b7d91e83d8905b8ef01d6839b52f50e9465d074e364e",
+              "0x56324239b309c16658e8753c16df9dd56db196921b695fafa5f2d43877bf57ab",
+              "0xbebfc2a8f190c7a756415001d9f7c996ed46e59ea932bc868387f01423665295"
+            ],
+            "transactionsRoot": "0xea0ec655f8e66151b0c72e74ae5808fe4333205ed15ca65c56b0afe0c4fc1ef8",
+            "uncles": [],
+            "withdrawals": [],
+            "withdrawalsRoot": "0xdc5bd4c578d70e8dcd85152721bf8c2124f05920eb1fbf135f1059db608805a8"
+          }
+        },
+        {
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "latency_ms": 87.38,
+          "method": "eth_syncing",
+          "ok": false,
+          "result": null
+        },
+        {
+          "error": null,
+          "latency_ms": 85.85,
+          "method": "net_version",
+          "ok": true,
+          "result": "8453"
+        },
+        {
+          "error": null,
+          "latency_ms": 88.58,
+          "method": "eth_feeHistory",
+          "ok": true,
+          "result": {
+            "baseFeePerBlobGas": [
+              "0x1",
+              "0x1",
+              "0x1",
+              "0x1",
+              "0x1",
+              "0x1"
+            ],
+            "baseFeePerGas": [
+              "0x4c4b40",
+              "0x4c4b40",
+              "0x4c4b40",
+              "0x4c4b40",
+              "0x4c4b40",
+              "0x4c4b40"
+            ],
+            "blobGasUsedRatio": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gasUsedRatio": [
+              0.1146431,
+              0.17528145,
+              0.0627019,
+              0.06321865,
+              0.08870235
+            ],
+            "oldestBlock": "0x3cad6ee",
+            "reward": [
+              [
+                "0xbac04",
+                "0x118c30",
+                "0x2e7905"
+              ],
+              [
+                "0xf4240",
+                "0x3d0900",
+                "0x8f6ec0"
+              ],
+              [
+                "0xf4240",
+                "0xf4240",
+                "0x989680"
+              ],
+              [
+                "0x43238",
+                "0x118c30",
+                "0xb47e35"
+              ],
+              [
+                "0xf4240",
+                "0x118c30",
+                "0x3d0900"
+              ]
+            ]
+          }
+        },
+        {
+          "error": null,
+          "latency_ms": 85.61,
+          "method": "eth_maxPriorityFeePerGas",
+          "ok": true,
+          "result": "0xf4240"
+        },
+        {
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "latency_ms": 86.34,
+          "method": "net_peerCount",
+          "ok": false,
+          "result": null
+        }
+      ],
+      "capabilities": {
+        "eth_feeHistory": true,
+        "eth_maxPriorityFeePerGas": true,
+        "net_peerCount": false
+      },
+      "chain_id": 8453,
+      "chain_id_matches_expected": true,
+      "client_version": "reth/v2.5.2-9e380dd/x86_64-unknown-linux-gnu/base/v1.5.6",
+      "expected_chain_id": 8453,
+      "family": "op-stack",
+      "fee_history": {
+        "base_fee_max_wei": 5000000,
+        "base_fee_min_wei": 5000000,
+        "gas_used_ratio_avg": 0.1009,
+        "oldest_block": 63624942,
+        "priority_fee_p50_avg_wei": 1690000
+      },
+      "gas_price_wei": 6000000,
+      "health_score": 93,
+      "latest_block": {
+        "age_seconds": 0,
+        "base_fee_per_gas_wei": 5000000,
+        "gas_limit": 40000000,
+        "gas_used": 2528746,
+        "gas_utilization_pct": 6.32,
+        "hash": "0xc618116b3abb7a2aa1596d460da864e3ff51771e79755a512f3204caa7081e4d",
+        "number": 63624945,
+        "timestamp": 1795915364,
+        "transaction_count": 14
+      },
+      "max_priority_fee_per_gas_wei": 1000000,
+      "name": "base-mainnet",
+      "net_version": "8453",
+      "ok": true,
+      "peer_count": null,
+      "progression": {
+        "blocks_advanced": 91870,
+        "elapsed_seconds": 18373.0,
+        "estimated_block_time_seconds": 0.2,
+        "previous_block": 63533074
+      },
+      "success_ratio": 0.8571,
+      "successful_calls": 6,
+      "syncing": false,
+      "total_calls": 7
+    },
+    {
+      "anomalies": [],
+      "avg_latency_ms": 227.48,
+      "block_number": 160158294,
+      "calls": [
+        {
+          "error": null,
+          "latency_ms": 228.74,
+          "method": "eth_chainId",
+          "ok": true,
+          "result": "0xa"
+        },
+        {
+          "error": null,
+          "latency_ms": 254.77,
+          "method": "eth_blockNumber",
+          "ok": true,
+          "result": "0x98bd256"
+        },
+        {
+          "error": null,
+          "latency_ms": 224.94,
+          "method": "eth_gasPrice",
+          "ok": true,
+          "result": "0x1024c6"
+        },
+        {
+          "error": null,
+          "latency_ms": 225.6,
+          "method": "web3_clientVersion",
+          "ok": true,
+          "result": "op-reth/v2.8.1-72207294/x86_64-linux"
+        },
+        {
+          "error": null,
+          "latency_ms": 219.01,
+          "method": "eth_getBlockByNumber",
+          "ok": true,
+          "result": {
+            "baseFeePerGas": "0xe286",
+            "blobGasUsed": "0x285500",
+            "difficulty": "0x0",
+            "excessBlobGas": "0x0",
+            "extraData": "0x01000000fa000000020000000000000000",
+            "gasLimit": "0x2625a00",
+            "gasUsed": "0xe24ed6",
+            "hash": "0xc9a791dfc1bcca2840fac314c8deef78d45755f9f46a4c34eac3d29b4d84d1fc",
+            "logsBloom": "0x0822200800004000000000000000400000000008000908000004008000d10000800010004000002008200800000c0020000040000004220201800002080000c00000100510000428200000080010141000040048000000460000c000001802000000000100501000000100a202000021000000400010800200840010020c1041009100000a1020200024000040100082000040401008010040008010030014002408000002201000480002040000820000040010000000400000a80000400240280010030004000000014e04020000000081060000000010000000021100808c0208020100000000401004000002000000101102010002080000080210400220",
+            "miner": "0x4200000000000000000000000000000000000011",
+            "mixHash": "0x5e1f73ba3b659a9f1bfd86a9707a60c6db3e31d8cda115ae65d2ef14567b1266",
+            "nonce": "0x0000000000000000",
+            "number": "0x98bd256",
+            "parentBeaconBlockRoot": "0x80799b930a873c89613b57f64902831df84f3b7e6e90f4f5fa3051507202aba1",
+            "parentHash": "0x561bd64df0448b300111d3997abf5fc3ab4a3a627fce916ef29052b3c027c224",
+            "receiptsRoot": "0x8696f067c2c6c75b8b25299371c0f80791424f8ed850274f367923753cfa6c65",
+            "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x41c7",
+            "stateRoot": "0x27f0a4f672226a4e0dde6af5bc41dfa8bef77ccd6bb40aa2a5b6f61dd53f1803",
+            "timestamp": "0x6b0b7e65",
+            "transactions": [
+              "0x63991dda58d63141f4702bd1a8266093de77a8c580a0fc5c88f1da9704ee0e8d",
+              "0xee3a05fabf577cb0e1842a510766328902560e0a30fbd96795e7884118e45cfd",
+              "0xc97892fb28738d2652d0cd7e451e388d11373d6acbd33bc847215f315b9a076f",
+              "0x9502ad19fc3d6096ee41014b2cdb95b984040a46775f36fba5a33b2321c85272",
+              "0xcc83e590fecdf109b2daf5e993cde9fafe0f3792656040ba72b8237bd39fa5d9",
+              "0xe477c20576da4ba1bcb140566f8eb36d472bcf69a7b2c750d1d49e32ef5365be",
+              "0xabe012dfc3a30791168da8d63c06aa446f3a55627ba6e55179108efabf9d9ba8",
+              "0x104284a6093d56a507e8a1b70b8b4bca2465f7e4d8a3fb106873540522b63870",
+              "0xa18c5fdfc3ece035f02c426e2cbff4d35ab400459bd8588b40e8ca9fe36daf57",
+              "0xe2b8c043bb8c4a40a71ad0f0663aa619b46163ce87a8ede2b74f9d864bbe331c",
+              "0x03ed6f2c83f29f1f5f062555b444e2c81bdcf73c5104407780a01ae905ed6c50",
+              "0x99c24321c27637e4edc71daa689054d036fc4accd47c6bc6b40bea4bf262c90a",
+              "0x12fa2399f44eab57743ba08413f27cae8219780c0cb450bc63030b84e80a3f2e",
+              "0x55c418daa5c47321a509920caf71fe7285eb26d56f9826fd0bff92721ac4e985",
+              "0xa3290d6f5d10613d572c119e53f75020c245f39de08c1447b3e6bd7d2b36fdf8",
+              "0x18e7b2552dbda3912a010edb2d13c3029c62c6f646adea9fd584c135df01e944",
+              "0xda102ab6628aa858f2a2dfadbedb3c81fc9828f413f15bac4aedeae6e79c331c",
+              "0xab1efb4bb57b467efc37ceaaaa773e45bfb713ef1cfc5bcf975bccb39d6b7477",
+              "0x665713be98378aa583e8c16e10e846994bac5c897819be1d378154673fd67330",
+              "0x5de1eb3d24c7d982c15f74e5181b250d946914c2effb60d8937de52815ff50f6",
+              "0x23adc579c154c90955f595c694dd73b1d6f0fbd533e9a66ec428ea4c5b2d789b",
+              "0x065b5ac884df8aa1b28deba52fc69100af0a86b9b1cad40e076562b767462eaa",
+              "0x69464129909c8ec1600ed593e5d0e5aa7a4be2b37359ef22f8288b27805a4bbd",
+              "0x9edf1bbcf01fe86124610ba979ddbb1784db80b61b0441a5d0d8ace0c285d81c",
+              "0x9cf5e76cf6254529aded23cbecaa6a415fe623ed0238ed9ffc067ec6fc312646",
+              "0x037ac74e49604451cbfe58192c2a611ade84087413be94ed5235060c5c9f6142",
+              "0x7fbd142ed5f6049ffa2928bd5056a9ee3d4126222f117d0369d6b624b041762d",
+              "0x8e5896be521b8b1a6ff6c2e19c6b24830cc43cf395d5845e6b91eb1896dc13c8",
+              "0x44f7041e4e2b7edd5ea227d11abbe465e4d1b31bcb2c157edb4821c2ab2d5bba",
+              "0x3aaf7463d4b1e4d500279a281c1ebb4b97ce37682ce2710173577157de4d4bf0",
+              "0xbbdb4964ad74252379a4edf12f52188b7d37e234a3b14a72ead00703139d408a",
+              "0x53bdf8c260c8e921ce4c618ade7a68ae6cb4ba14e301c506eb247f00609256e8",
+              "0xb2212bfc4e311839e41000ae8d0f0a508b6bef4fa8639e4e99769e0ff5fd5af2"
+            ],
+            "transactionsRoot": "0xe89f49f598f753d99e1b96136b435a6768a47300f6a550940e0191b5e004b347",
+            "uncles": [],
+            "withdrawals": [],
+            "withdrawalsRoot": "0xa950d05f77e816d64593ffd8360bd1f2b8545dfd78c63d387cecec4e0aa67f94"
+          }
+        },
+        {
+          "error": null,
+          "latency_ms": 243.58,
+          "method": "eth_syncing",
+          "ok": true,
+          "result": false
+        },
+        {
+          "error": null,
+          "latency_ms": 195.72,
+          "method": "net_version",
+          "ok": true,
+          "result": "10"
+        },
+        {
+          "error": null,
+          "latency_ms": 207.04,
+          "method": "eth_feeHistory",
+          "ok": true,
+          "result": {
+            "baseFeePerBlobGas": [
+              "0x1",
+              "0x1",
+              "0x1",
+              "0x1",
+              "0x1",
+              "0x1"
+            ],
+            "baseFeePerGas": [
+              "0xe309",
+              "0xe2f4",
+              "0xe2e9",
+              "0xe2af",
+              "0xe286",
+              "0xe24b"
+            ],
+            "blobGasUsedRatio": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "gasUsedRatio": [
+              0.453033925,
+              0.475769925,
+              0.373309725,
+              0.41011915,
+              0.37078295
+            ],
+            "oldestBlock": "0x98bd252",
+            "reward": [
+              [
+                "0x3e8",
+                "0x3e8",
+                "0x4c4b40"
+              ],
+              [
+                "0x3e8",
+                "0x3e8",
+                "0x4c4b40"
+              ],
+              [
+                "0x3e8",
+                "0x3e8",
+                "0x11561"
+              ],
+              [
+                "0x3e8",
+                "0x3e8",
+                "0xf4240"
+              ],
+              [
+                "0x3e8",
+                "0x3e8",
+                "0x1b11"
+              ]
+            ]
+          }
+        },
+        {
+          "error": null,
+          "latency_ms": 209.19,
+          "method": "eth_maxPriorityFeePerGas",
+          "ok": true,
+          "result": "0xf4240"
+        },
+        {
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latency_ms": 240.58,
+          "method": "net_peerCount",
+          "ok": false,
+          "result": null
+        }
+      ],
+      "capabilities": {
+        "eth_feeHistory": true,
+        "eth_maxPriorityFeePerGas": true,
+        "net_peerCount": false
+      },
+      "chain_id": 10,
+      "chain_id_matches_expected": true,
+      "client_version": "op-reth/v2.8.1-72207294/x86_64-linux",
+      "expected_chain_id": 10,
+      "family": "op-stack",
+      "fee_history": {
+        "base_fee_max_wei": 58121,
+        "base_fee_min_wei": 57931,
+        "gas_used_ratio_avg": 0.4166,
+        "oldest_block": 160158290,
+        "priority_fee_p50_avg_wei": 1000
+      },
+      "gas_price_wei": 1057990,
+      "health_score": 100,
+      "latest_block": {
+        "age_seconds": 0,
+        "base_fee_per_gas_wei": 57990,
+        "gas_limit": 40000000,
+        "gas_used": 14831318,
+        "gas_utilization_pct": 37.08,
+        "hash": "0xc9a791dfc1bcca2840fac314c8deef78d45755f9f46a4c34eac3d29b4d84d1fc",
+        "number": 160158294,
+        "timestamp": 1795915365,
+        "transaction_count": 33
+      },
+      "max_priority_fee_per_gas_wei": 1000000,
+      "name": "optimism-mainnet",
+      "net_version": "10",
+      "ok": true,
+      "peer_count": null,
+      "progression": {
+        "blocks_advanced": 9187,
+        "elapsed_seconds": 18373.0,
+        "estimated_block_time_seconds": 2.0,
+        "previous_block": 160149107
+      },
+      "success_ratio": 1.0,
+      "successful_calls": 7,
+      "syncing": false,
+      "total_calls": 7
+    },
+    {
+      "anomalies": [],
+      "avg_latency_ms": 109.88,
+      "block_number": 528421017,
+      "calls": [
+        {
+          "error": null,
+          "latency_ms": 136.45,
+          "method": "eth_chainId",
+          "ok": true,
+          "result": "0xa4b1"
+        },
+        {
+          "error": null,
+          "latency_ms": 111.11,
+          "method": "eth_blockNumber",
+          "ok": true,
+          "result": "0x1f7f1099"
+        },
+        {
+          "error": null,
+          "latency_ms": 112.02,
+          "method": "eth_gasPrice",
+          "ok": true,
+          "result": "0x131a230"
+        },
+        {
+          "error": null,
+          "latency_ms": 107.52,
+          "method": "web3_clientVersion",
+          "ok": true,
+          "result": "nitro/v3.13.0-rc.9+b72783f-20261116T155937Z/linux-arm64/go1.27.3"
+        },
+        {
+          "error": null,
+          "latency_ms": 109.38,
+          "method": "eth_getBlockByNumber",
+          "ok": true,
+          "result": {
+            "baseFeePerGas": "0x1317b20",
+            "difficulty": "0x1",
+            "extraData": "0xc7b1f899678dc0694c21d2995cd3428879ff6ed3e092e3d6ecd7bd220333840e",
+            "gasLimit": "0x4000000000000",
+            "gasUsed": "0x281f6",
+            "hash": "0x9c62a7252dd97110d54c83961c02e2287d6df63742c5a3ec584d82397afd2f44",
+            "l1BlockNumber": "0x194a05b",
+            "logsBloom": "0x00000000000000000000000000000800000000000000000000000002000000000400000000000000000000000000000000000000000000000000000000000000000010000000000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000800010000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000000000000000000000000000000000008002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000",
+            "miner": "0xa4b000000000000000000073657175656e636572",
+            "mixHash": "0x00000000000291a4000000000194a05b000000000000003d0001000000000000",
+            "nonce": "0x000000000028286d",
+            "number": "0x1f7f1099",
+            "parentHash": "0x85e8ca5eeab4a17e74073d2a99c3799a03193177e75dbc756dcb0ac4cf644a40",
+            "receiptsRoot": "0x44ad739029db5246dee3eeb07908cf3a977dd28e5f08aa7c88ff575d0effec02",
+            "sendCount": "0x291a4",
+            "sendRoot": "0xc7b1f899678dc0694c21d2995cd3428879ff6ed3e092e3d6ecd7bd220333840e",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x4e2",
+            "stateRoot": "0x6340ccb370ee6a6a001f71c85962d9fbb1b5f6d2033f2b5f3bd2be0101b19f1f",
+            "timestamp": "0x6b0b7e66",
+            "transactions": [
+              "0x85d0045231b496246ae1cc663cc705879c35fa6a392cb3133bcb9c2e6bbe4755",
+              "0xbfbf731a9a7b9125212f5053a35fbb02218b18928473288506e557c29a5a7748",
+              "0x71cd28a305e345b59e9be216d0902e9fd7358717f447d7e3add00c27f80dc6f8"
+            ],
+            "transactionsRoot": "0xa3da09a298b4bfe1cf32b5a361aaed066d5a8ba24459e291e70d7faaa0e16d65",
+            "uncles": []
+          }
+        },
+        {
+          "error": "{\"code\": -32601, \"message\": \"the method eth_syncing does not exist/is not available\"}",
+          "latency_ms": 90.03,
+          "method": "eth_syncing",
+          "ok": false,
+          "result": null
+        },
+        {
+          "error": null,
+          "latency_ms": 82.82,
+          "method": "net_version",
+          "ok": true,
+          "result": "42161"
+        },
+        {
+          "error": null,
+          "latency_ms": 96.61,
+          "method": "eth_feeHistory",
+          "ok": true,
+          "result": {
+            "baseFeePerGas": [
+              "0x1315410",
+              "0x1312d00",
+              "0x1317b20",
+              "0x131a230",
+              "0x1312d00",
+              "0x1313ca0"
+            ],
+            "gasUsedRatio": [
+              0.03377628571428572,
+              0.04685007142857143,
+              0.058561,
+              0.008069071428571429,
+              0.009569071428571429
+            ],
+            "oldestBlock": "0x1f7f1097",
+            "reward": [
+              [
+                "0x0",
+                "0x0",
+                "0x0"
+              ],
+              [
+                "0x0",
+                "0x0",
+                "0x0"
+              ],
+              [
+                "0x0",
+                "0x0",
+                "0x0"
+              ],
+              [
+                "0x0",
+                "0x0",
+                "0x0"
+              ],
+              [
+                "0x0",
+                "0x0",
+                "0x0"
+              ]
+            ]
+          }
+        },
+        {
+          "error": null,
+          "latency_ms": 96.89,
+          "method": "eth_maxPriorityFeePerGas",
+          "ok": true,
+          "result": "0x0"
+        },
+        {
+          "error": "{\"code\": -32601, \"message\": \"the method net_peerCount does not exist/is not available\"}",
+          "latency_ms": 87.95,
+          "method": "net_peerCount",
+          "ok": false,
+          "result": null
+        }
+      ],
+      "capabilities": {
+        "eth_feeHistory": true,
+        "eth_maxPriorityFeePerGas": true,
+        "net_peerCount": false
+      },
+      "chain_id": 42161,
+      "chain_id_matches_expected": true,
+      "client_version": "nitro/v3.13.0-rc.9+b72783f-20261116T155937Z/linux-arm64/go1.27.3",
+      "expected_chain_id": 42161,
+      "family": "arbitrum-nitro",
+      "fee_history": {
+        "base_fee_max_wei": 20030000,
+        "base_fee_min_wei": 20000000,
+        "gas_used_ratio_avg": 0.0314,
+        "oldest_block": 528421015,
+        "priority_fee_p50_avg_wei": 0
+      },
+      "gas_price_wei": 20030000,
+      "health_score": 93,
+      "latest_block": {
+        "age_seconds": 1,
+        "base_fee_per_gas_wei": 20020000,
+        "gas_limit": 1125899906842624,
+        "gas_used": 164342,
+        "gas_utilization_pct": 0.0,
+        "hash": "0x9c62a7252dd97110d54c83961c02e2287d6df63742c5a3ec584d82397afd2f44",
+        "number": 528421017,
+        "timestamp": 1795915366,
+        "transaction_count": 3
+      },
+      "max_priority_fee_per_gas_wei": 0,
+      "name": "arbitrum-one",
+      "net_version": "42161",
+      "ok": true,
+      "peer_count": null,
+      "progression": {
+        "blocks_advanced": 52490,
+        "elapsed_seconds": 18373.0,
+        "estimated_block_time_seconds": 0.35,
+        "previous_block": 528368527
+      },
+      "success_ratio": 0.8571,
+      "successful_calls": 6,
+      "syncing": false,
+      "total_calls": 7
+    },
+    {
+      "anomalies": [],
+      "avg_latency_ms": 76.44,
+      "block_number": 101675034,
+      "calls": [
+        {
+          "error": null,
+          "latency_ms": 76.14,
+          "method": "eth_chainId",
+          "ok": true,
+          "result": "0xa86a"
+        },
+        {
+          "error": null,
+          "latency_ms": 83.12,
+          "method": "eth_blockNumber",
+          "ok": true,
+          "result": "0x60f701a"
+        },
+        {
+          "error": null,
+          "latency_ms": 83.75,
+          "method": "eth_gasPrice",
+          "ok": true,
+          "result": "0x1bf08eb96"
+        },
+        {
+          "error": null,
+          "latency_ms": 91.16,
+          "method": "web3_clientVersion",
+          "ok": true,
+          "result": "avalanchego/1.15.3 [database=v1.4.5, rpcchainvm=47, commit=983815fd993acf846a27749b598f0fea4d876a75, go=1.26.10]"
+        },
+        {
+          "error": null,
+          "latency_ms": 92.29,
+          "method": "eth_getBlockByNumber",
+          "ok": true,
+          "result": {
+            "baseFeePerGas": "0x1bf08eb00",
+            "blobGasUsed": "0x0",
+            "blockExtraData": "0x",
+            "blockGasCost": "0x0",
+            "difficulty": "0x1",
+            "excessBlobGas": "0x0",
+            "extDataGasUsed": "0x0",
+            "extDataHash": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+            "extraData": "0x000000000000",
+            "gasLimit": "0x4c4b400",
+            "gasUsed": "0x13f36",
+            "hash": "0x7bef0eb06134b4b2bf8e5bf6aceccbf7b317ee525e75d3a9c82c3596a971501d",
+            "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "minDelayExcess": "0x68d13a",
+            "minPriceExponent": "0x83378b98482090ea",
+            "miner": "0x0100000000000000000000000000000000000000",
+            "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "nonce": "0x0000000000000000",
+            "number": "0x60f701a",
+            "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "parentHash": "0xeb52b88d2e18f40ff927c61e0f8efcdd7b3d240e84738ba9dffee53814bc271b",
+            "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+            "settledExcess": "0x1d7a545ad",
+            "settledGasNumerator": "0x1d1746",
+            "settledGasUnix": "0x6b0b7e5e",
+            "settledHeight": "0x60f7012",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x340",
+            "stateRoot": "0x51166a221e5b502402ab7b34a764770560722cd871ced948d18d498d0f2e497d",
+            "targetExponent": "0x2c5c860",
+            "timestamp": "0x6b0b7e66",
+            "timestampMilliseconds": "0x1a224e5c162",
+            "totalDifficulty": "0x0",
+            "transactions": [
+              "0x8774d6104bd2a2ef2c2f6fb3f2376a74fa06cceb0fb5fd1525f7ccdc67306516"
+            ],
+            "transactionsRoot": "0xcd6fa31482469927e9a196e4ebb8ea3f57af9897ce3eb620d2e15344d5a63b51",
+            "uncles": []
+          }
+        },
+        {
+          "error": "{\"code\": -32000, \"message\": \"not implemented in coreth\"}",
+          "latency_ms": 44.57,
+          "method": "eth_syncing",
+          "ok": false,
+          "result": null
+        },
+        {
+          "error": null,
+          "latency_ms": 32.19,
+          "method": "net_version",
+          "ok": true,
+          "result": "43114"
+        },
+        {
+          "error": null,
+          "latency_ms": 77.14,
+          "method": "eth_feeHistory",
+          "ok": true,
+          "result": {
+            "baseFeePerGas": [
+              "0x1bf08eb00",
+              "0x1bf08eb00",
+              "0x1bf08eb00",
+              "0x1bf08eb00",
+              "0x1bf08eb00",
+              "0x1bf165af0"
+            ],
+            "gasUsedRatio": [
+              0.00725765,
+              0.00127045,
+              0.0045625,
+              0.006050825,
+              0.001021475
+            ],
+            "oldestBlock": "0x60f7016",
+            "reward": [
+              [
+                "0x96",
+                "0x96",
+                "0x3b9aca00"
+              ],
+              [
+                "0x3b9aca00",
+                "0x3b9aca00",
+                "0x652c44c0"
+              ],
+              [
+                "0x861c4743",
+                "0x861c4743",
+                "0xdf847661"
+              ],
+              [
+                "0x989680",
+                "0x989680",
+                "0x3b9aca00"
+              ],
+              [
+                "0x3b9aca00",
+                "0x3b9aca00",
+                "0x3b9aca00"
+              ]
+            ]
+          }
+        },
+        {
+          "error": null,
+          "latency_ms": 87.68,
+          "method": "eth_maxPriorityFeePerGas",
+          "ok": true,
+          "result": "0x96"
+        },
+        {
+          "error": null,
+          "latency_ms": 86.72,
+          "method": "net_peerCount",
+          "ok": true,
+          "result": "0x25d"
+        }
+      ],
+      "capabilities": {
+        "eth_feeHistory": true,
+        "eth_maxPriorityFeePerGas": true,
+        "net_peerCount": true
+      },
+      "chain_id": 43114,
+      "chain_id_matches_expected": true,
+      "client_version": "avalanchego/1.15.3 [database=v1.4.5, rpcchainvm=47, commit=983815fd993acf846a27749b598f0fea4d876a75, go=1.26.10]",
+      "expected_chain_id": 43114,
+      "family": "avalanche",
+      "fee_history": {
+        "base_fee_max_wei": 7500880624,
+        "base_fee_min_wei": 7500000000,
+        "gas_used_ratio_avg": 0.004,
+        "oldest_block": 101675030,
+        "priority_fee_p50_avg_wei": 852000069
+      },
+      "gas_price_wei": 7500000150,
+      "health_score": 93,
+      "latest_block": {
+        "age_seconds": 2,
+        "base_fee_per_gas_wei": 7500000000,
+        "gas_limit": 80000000,
+        "gas_used": 81718,
+        "gas_utilization_pct": 0.1,
+        "hash": "0x7bef0eb06134b4b2bf8e5bf6aceccbf7b317ee525e75d3a9c82c3596a971501d",
+        "number": 101675034,
+        "timestamp": 1795915366,
+        "transaction_count": 1
+      },
+      "max_priority_fee_per_gas_wei": 150,
+      "name": "avalanche-c-chain",
+      "net_version": "43114",
+      "ok": true,
+      "peer_count": 605,
+      "progression": {
+        "blocks_advanced": 17575,
+        "elapsed_seconds": 18373.0,
+        "estimated_block_time_seconds": 1.045,
+        "previous_block": 101657459
+      },
+      "success_ratio": 0.8571,
+      "successful_calls": 6,
+      "syncing": false,
+      "total_calls": 7
+    }
+  ],
+  "sampling_interval_minutes": 15,
+  "schema_version": 3
+}
