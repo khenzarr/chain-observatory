@@ -1,11 +1,12 @@
 # Observatory Report Index
 
-Updated: `2026-12-12T08:41:16+00:00`
+Updated: `2026-12-13T00:37:28+00:00`
 
-Total observations: **377**
+Total observations: **378**
 
 ## Daily reports
 
+- [2026-12-13](daily/2026-12-13.md) — 1 observations
 - [2026-12-12](daily/2026-12-12.md) — 1 observations
 - [2026-12-11](daily/2026-12-11.md) — 2 observations
 - [2026-12-10](daily/2026-12-10.md) — 1 observations
